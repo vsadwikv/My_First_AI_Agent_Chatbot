@@ -18,7 +18,7 @@ A simple AI chatbot project built using Python and Ollama with the Qwen 2.5 3B m
 
 ## Installation
 
-```PowerShell
+```Shell
 ollama pull qwen2.5:3b
 ```
 
@@ -39,7 +39,3 @@ http://127.0.0.1:8000
 ## Technologies Used
 
 Python | Ollama | Qwen 2.5 3B | HTML | CSS | JavaScript
-
-## Author
-
-Learning and exploring Agentic AI development with Python and Ollama.
