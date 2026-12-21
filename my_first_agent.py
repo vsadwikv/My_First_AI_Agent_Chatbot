@@ -17,7 +17,7 @@ HTML_PAGE = """
         background: #f5f5f5;
     }
     #chat { 
-        background: #000; 
+        background: #fff; 
         border: 1px solid #ddd; 
         border-radius: 8px; 
         padding: 16px; 
